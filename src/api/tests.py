@@ -102,7 +102,6 @@ class TodoListTests(APITestCase):
         get_response = self.client.get(f"/api/todolists/{todolist_id}/")
         self.assertEqual(put_response.status_code, status.HTTP_200_OK)
         self.assertEqual(get_response.data["title"], "changed title")
-        self.assertTrue(False)
 
     def test_delete_todolist(self):
         # add todolist
